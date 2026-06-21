@@ -1,0 +1,4 @@
+aiogram==3.28.2
+python-dotenv
+scikit-learn
+openpyxl
